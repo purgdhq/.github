@@ -14,7 +14,7 @@ A disk cleaner for Linux that explains before it cleans.
 
 ---
 
-Most cleaners show a big number and a button. purgd tells you what each item is, what happens if it goes and whether it comes back, then moves only what you choose to the Trash, so you can always undo it.
+Most cleaners show a big number and a button. purgd tells you what each item is, what happens if it goes and whether it comes back, then moves only what you choose to the Trash, so you can undo it.
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/purgdhq/purgd/main/install.sh | sh
