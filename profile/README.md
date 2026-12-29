@@ -22,7 +22,7 @@ curl -fsSL https://raw.githubusercontent.com/purgdhq/purgd/main/install.sh | sh
 
 **What we care about**
 
-- **Explain first.** Every item comes with plain words, never "junk" or "boost".
+- **Explain first.** Every item comes with plain words.
 - **Nothing surprising.** Scanning changes nothing. Cleaning asks first, with the exact size.
 - **Undo is normal.** Cleaning moves to the Trash, the same one your file manager uses.
 - **Yours stays yours.** No network, no telemetry, no account. Private folders are sized, never listed.
