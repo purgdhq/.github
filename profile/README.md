@@ -30,4 +30,4 @@ curl -fsSL https://raw.githubusercontent.com/purgdhq/purgd/main/install.sh | sh
 
 **Help wanted**
 
-purgd knows over 140 locations so far, from package caches to build output. Adding the next one is a small, friendly first contribution: see [catalog entries](https://github.com/purgdhq/purgd/blob/main/CONTRIBUTING.md#catalog-entries). Found something odd? [Open an issue](https://github.com/purgdhq/purgd/issues/new/choose).
+purgd knows over 150 locations so far, from package caches to build output. Adding the next one is a small, friendly first contribution: see [catalog entries](https://github.com/purgdhq/purgd/blob/main/CONTRIBUTING.md#catalog-entries). Found something odd? [Open an issue](https://github.com/purgdhq/purgd/issues/new/choose).
