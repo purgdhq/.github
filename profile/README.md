@@ -24,10 +24,10 @@ curl -fsSL https://raw.githubusercontent.com/purgdhq/purgd/main/install.sh | sh
 
 - **Explain first.** Every item comes with plain words.
 - **Nothing surprising.** Scanning changes nothing. Cleaning asks first, with the exact size.
-- **Undo is normal.** Cleaning moves to the Trash, the same one your file manager uses.
-- **Yours stays yours.** No network, no telemetry, no account. Private folders are sized, never listed.
+- **Undo is normal.** Cleaning moves to the Trash, the same one your file manager uses. What goes for good, such as old kernels, says so first.
+- **Local first.** No telemetry, no account. Private folders are sized, never listed.
 - **Free and open.** GPL-3.0-or-later, all of it, with no paid tier.
 
 **Help wanted**
 
-purgd knows over 150 locations so far, from package caches to build output. Adding the next one is a small, friendly first contribution: see [catalog entries](https://github.com/purgdhq/purgd/blob/main/CONTRIBUTING.md#catalog-entries). Found something odd? [Open an issue](https://github.com/purgdhq/purgd/issues/new/choose).
+purgd knows over 200 places so far, from package caches to build output. Adding the next one is a small, friendly first contribution: see [catalog entries](https://github.com/purgdhq/purgd/blob/main/CONTRIBUTING.md#catalog-entries). Found something odd? [Open an issue](https://github.com/purgdhq/purgd/issues/new/choose).
